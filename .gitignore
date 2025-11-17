@@ -1,0 +1,17 @@
+.logfire
+.venv
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+dist/
+uv.lock
+coverage/
+venv
+pydantic_ai_chatbot.egg-info/
+.env.example
+setup_project.bat
+pyproject.toml
